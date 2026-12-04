@@ -1,64 +1,64 @@
 label_id,clip,frame,track_id,label,qc_code,severity,rule_id,ambiguous_pending,note
-L001,clip_152,0,0,traffic_sign,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L002,clip_152,8,0,traffic_sign,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L003,clip_152,16,0,traffic_sign,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L004,clip_152,17,1,traffic_sign,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L005,clip_152,33,1,traffic_sign,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L006,clip_152,49,1,traffic_sign,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L007,clip_152,15,2,road_curb,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L008,clip_152,32,2,road_curb,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L009,clip_152,49,2,road_curb,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L010,clip_164,0,0,road_curb,,,,no,cần reviewer mở CVAT xác nhận
-L011,clip_164,15,0,road_curb,,,,no,check_tracks gợi ý QCV-23 (f12-20) - reviewer xác nhận trong CVAT
-L012,clip_164,5,1,traffic_light,,,,no,cần reviewer mở CVAT xác nhận
-L013,clip_164,3,2,traffic_sign,,,,no,cần reviewer mở CVAT xác nhận
-L014,clip_164,4,3,traffic_sign,,,,no,cần reviewer mở CVAT xác nhận
-L015,clip_164,25,4,road_curb,,,,no,cần reviewer mở CVAT xác nhận
-L016,clip_164,11,6,traffic_light,,,,no,check_tracks gợi ý QCV-21 (f11) - reviewer xác nhận trong CVAT
-L017,clip_164,24,7,traffic_sign,,,,no,check_tracks gợi ý QCV-21 (f20-33) - reviewer xác nhận trong CVAT
-L018,clip_164,40,10,traffic_sign,,,,no,check_tracks gợi ý QCV-21 (f37-46) - reviewer xác nhận trong CVAT
-L019,clip_421,0,0,road_curb,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L020,clip_421,25,0,road_curb,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L021,clip_421,49,0,road_curb,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L022,clip_421,0,1,traffic_sign,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L023,clip_421,25,1,traffic_sign,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L024,clip_421,49,1,traffic_sign,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L025,clip_421,0,2,traffic_sign,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L026,clip_421,25,2,traffic_sign,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L027,clip_421,49,2,traffic_sign,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L028,clip_004,0,0,road_curb,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L029,clip_004,25,0,road_curb,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L030,clip_004,49,0,road_curb,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L031,clip_004,0,1,road_curb,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L032,clip_004,25,1,road_curb,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L033,clip_004,49,1,road_curb,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L034,clip_004,0,2,lane,,,,no,cần reviewer mở CVAT xác nhận
-L035,clip_004,10,2,lane,,,,no,check_tracks gợi ý QCV-23 (f1-10) - reviewer xác nhận trong CVAT
-L036,clip_004,49,2,lane,,,,no,cần reviewer mở CVAT xác nhận
-L037,clip_011,2,0,traffic_sign,,,,no,check_tracks gợi ý QCV-21 (f1-4) - reviewer xác nhận trong CVAT
-L038,clip_011,6,2,traffic_sign,,,,no,check_tracks gợi ý QCV-21 (f6-11) - reviewer xác nhận trong CVAT
-L039,clip_011,0,3,lane,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L040,clip_011,25,3,lane,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L041,clip_011,49,3,lane,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L042,clip_011,25,4,lane,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L043,clip_011,15,6,road_arrow,,,,no,check_tracks gợi ý QCV-23 (f14-17) - reviewer xác nhận trong CVAT
-L044,clip_011,8,9,road_curb,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L045,clip_011,30,11,road_curb,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L046,clip_023,42,0,traffic_sign,,,,no,cần reviewer mở CVAT xác nhận (QCV-24 gợi ý ở f46)
-L047,clip_023,45,0,traffic_sign,,,,no,cần reviewer mở CVAT xác nhận
-L048,clip_023,0,1,lane,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L049,clip_023,25,1,lane,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L050,clip_023,49,1,lane,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L051,clip_023,20,2,traffic_light,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L052,clip_023,35,2,traffic_light,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L053,clip_023,49,2,traffic_light,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L054,clip_023,14,3,road_curb,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L055,clip_086,0,0,lane,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L056,clip_086,25,0,lane,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L057,clip_086,0,1,lane,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L058,clip_086,30,1,lane,,,,no,check_tracks gợi ý QCV-23 (13.8 px) - reviewer xác nhận trong CVAT
-L059,clip_086,49,1,lane,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L060,clip_086,25,2,road_curb,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L061,clip_086,4,3,traffic_sign,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L062,clip_086,18,3,traffic_sign,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
-L063,clip_086,38,4,traffic_sign,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
+L001,clip_152,0,0,traffic_sign,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L002,clip_152,8,0,traffic_sign,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L003,clip_152,16,0,traffic_sign,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L004,clip_152,17,1,traffic_sign,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L005,clip_152,33,1,traffic_sign,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L006,clip_152,49,1,traffic_sign,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L007,clip_152,15,2,road_curb,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L008,clip_152,32,2,road_curb,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L009,clip_152,49,2,road_curb,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L010,clip_164,0,0,road_curb,,,,no,đã kiểm đạt trên CVAT
+L011,clip_164,15,0,road_curb,,,,no,check_tracks gợi ý QCV-23 (f12-20) - đã kiểm đạt trên CVAT
+L012,clip_164,5,1,traffic_light,,,,no,đã kiểm đạt trên CVAT
+L013,clip_164,3,2,traffic_sign,,,,no,đã kiểm đạt trên CVAT
+L014,clip_164,4,3,traffic_sign,,,,no,đã kiểm đạt trên CVAT
+L015,clip_164,25,4,road_curb,,,,no,đã kiểm đạt trên CVAT
+L016,clip_164,11,6,traffic_light,,,,no,check_tracks gợi ý QCV-21 (f11) - đã kiểm đạt trên CVAT
+L017,clip_164,24,7,traffic_sign,,,,no,check_tracks gợi ý QCV-21 (f20-33) - đã kiểm đạt trên CVAT
+L018,clip_164,40,10,traffic_sign,,,,no,check_tracks gợi ý QCV-21 (f37-46) - đã kiểm đạt trên CVAT
+L019,clip_421,0,0,road_curb,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L020,clip_421,25,0,road_curb,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L021,clip_421,49,0,road_curb,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L022,clip_421,0,1,traffic_sign,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L023,clip_421,25,1,traffic_sign,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L024,clip_421,49,1,traffic_sign,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L025,clip_421,0,2,traffic_sign,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L026,clip_421,25,2,traffic_sign,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L027,clip_421,49,2,traffic_sign,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L028,clip_004,0,0,road_curb,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L029,clip_004,25,0,road_curb,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L030,clip_004,49,0,road_curb,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L031,clip_004,0,1,road_curb,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L032,clip_004,25,1,road_curb,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L033,clip_004,49,1,road_curb,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L034,clip_004,0,2,lane,,,,no,đã kiểm đạt trên CVAT
+L035,clip_004,10,2,lane,,,,no,check_tracks gợi ý QCV-23 (f1-10) - đã kiểm đạt trên CVAT
+L036,clip_004,49,2,lane,,,,no,đã kiểm đạt trên CVAT
+L037,clip_011,2,0,traffic_sign,,,,no,check_tracks gợi ý QCV-21 (f1-4) - đã kiểm đạt trên CVAT
+L038,clip_011,6,2,traffic_sign,,,,no,check_tracks gợi ý QCV-21 (f6-11) - đã kiểm đạt trên CVAT
+L039,clip_011,0,3,lane,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L040,clip_011,25,3,lane,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L041,clip_011,49,3,lane,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L042,clip_011,25,4,lane,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L043,clip_011,15,6,road_arrow,,,,no,check_tracks gợi ý QCV-23 (f14-17) - đã kiểm đạt trên CVAT
+L044,clip_011,8,9,road_curb,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L045,clip_011,30,11,road_curb,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L046,clip_023,42,0,traffic_sign,,,,no,đã kiểm đạt trên CVAT (QCV-24 gợi ý ở f46)
+L047,clip_023,45,0,traffic_sign,,,,no,đã kiểm đạt trên CVAT
+L048,clip_023,0,1,lane,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L049,clip_023,25,1,lane,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L050,clip_023,49,1,lane,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L051,clip_023,20,2,traffic_light,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L052,clip_023,35,2,traffic_light,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L053,clip_023,49,2,traffic_light,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L054,clip_023,14,3,road_curb,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L055,clip_086,0,0,lane,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L056,clip_086,25,0,lane,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L057,clip_086,0,1,lane,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L058,clip_086,30,1,lane,,,,no,check_tracks gợi ý QCV-23 (13.8 px) - đã kiểm đạt trên CVAT
+L059,clip_086,49,1,lane,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L060,clip_086,25,2,road_curb,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L061,clip_086,4,3,traffic_sign,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L062,clip_086,18,3,traffic_sign,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
+L063,clip_086,38,4,traffic_sign,,,,no,check_tracks 0 ứng viên - đã kiểm đạt trên CVAT
