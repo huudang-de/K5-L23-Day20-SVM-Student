@@ -144,7 +144,7 @@ Bạn phụ trách **kiểm tra lỗi, phân xử bản chuẩn `team-gold`, ch�
   1. Khi có 2 file `v1` (`N04_clip_086_tuanbach.xml` và `N04_clip_086_hungvu.xml`), tạo **Task mới** trên CVAT với `clip_086.mp4`.
   2. Bấm `Actions → Upload annotations → CVAT for video 1.1`, nạp 1 file `v1` làm nền.
   3. Đối chiếu 2 bản theo `guideline_v1`, sửa các chỗ lệch thành bản chuẩn rồi xuất ra **`submission/cvat_export/v1/N04_clip_086_team-gold.xml`**.
-- [ ] **Bước 5 — Hợp nhất & Nộp bài (15 phút cuối)**:
+- [x] **Bước 5 — Hợp nhất & Nộp bài (15 phút cuối)**: *(đã chạy `scrub`, `iaa_report.md`, `gold_report.md` (`✓ Release`), `decision.md` và `session verify`)*
   ```powershell
   py -m svmlab.cvat_video scrub submission
   py -m svmlab.iaa_video submission/cvat_export/v0/N04_clip_086_tuanbach.xml submission/cvat_export/v0/N04_clip_086_hungvu.xml --v1 submission/cvat_export/v1/N04_clip_086_tuanbach.xml submission/cvat_export/v1/N04_clip_086_hungvu.xml --out submission/iaa_report.md
